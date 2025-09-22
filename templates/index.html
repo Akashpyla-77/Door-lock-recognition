@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Face Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Face Recognition</h1>
+        <div class="video-wrapper">
+            <video id="webcam" autoplay muted></video>
+            <canvas id="overlay"></canvas>
+        </div>
+        <div class="buttons">
+            <button onclick="startWebcam()">Start Webcam</button>
+            <button onclick="window.location.href='/add_faces'">Add New Faces</button>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
